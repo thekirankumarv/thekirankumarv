@@ -24,7 +24,7 @@
 <!-- About Me -->
 - 👨‍💻 I'm a <b>Full Stack Developer</b> with expertise in Web & Mobile Development
 
-- 🌐 Visit my portfolio: <a href="http://kirankumarv.netlify.app" target="_blank">kirankumarv.netlify.app</a>
+- 🌐 Visit my portfolio: <a href="https://kirankumarv.vercel.app" target="_blank">kirankumarv.vercel.app</a>
 
 - 📧 Reach me at: <a href="mailto:thekirankumarv@gmail.com">thekirankumarv@gmail.com
 
@@ -67,6 +67,8 @@
     <a href="#"><img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="TailwindCSS"/></a>
     <a href="#"><img src="https://img.shields.io/badge/Redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white" alt="Redux"/></a>
     <a href="#"><img src="https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js"/></a>
+    <a href="#"><img src="https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=white" alt="Expo"/></a>
+    <a href="#"><img src="https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white" alt="Flutter"/></a>
   </p>
   
   <!-- Backend & Database -->
@@ -76,6 +78,9 @@
     <a href="#"><img src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB" alt="Express.js"/></a>
     <a href="#"><img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/></a>
     <a href="#"><img src="https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase" alt="Firebase"/></a>
+    <a href="#"><img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/></a>
+    <a href="#"><img src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/></a>
+    <a href="#"><img src="https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/></a>
   </p>
   
   <!-- Tools & Platforms -->
